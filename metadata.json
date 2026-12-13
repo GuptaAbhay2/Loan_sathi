@@ -1,0 +1,6 @@
+{
+  "name": "LoanSaathi",
+  "description": "India's free loan & EMI calculator app with 100 Hinglish FAQs, document checklists, Loan Gyaan, and Gemini AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
